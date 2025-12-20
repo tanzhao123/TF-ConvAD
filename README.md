@@ -10,3 +10,8 @@ We compare our model with different baselines based on various metrics, and resu
 |:--:|
 | *Table 2. Multi-metrics results on real-world multivariate datasets.* |
 
+# Sensitivity studies
+Parameter sensitivity studies of main hyper-parameters in TFConv-AD.
+|![Figure3](pic/epoch.png)|
+|:--:| 
+| *Figure 1.The performance under different numbers of epoch.* |
