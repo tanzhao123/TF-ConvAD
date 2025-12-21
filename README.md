@@ -10,6 +10,14 @@ We compare our model with different baselines based on various metrics, and resu
 |:--:|
 | *Table 2. Multi-metrics results on real-world multivariate datasets.* |
 
+<!-- Figure2：75%大小并居中（GFM语法） -->
+<p align="center">
+  ![Figure2](pic/result2.png){: width="75%"}
+</p>
+<p align="center">
+  *Table 2. Multi-metrics results on real-world multivariate datasets.*
+</p>
+
 # Sensitivity studies
 Parameter sensitivity studies of main hyper-parameters in TFConv-AD.
 |![Figure3](pic/epoch.png)|
