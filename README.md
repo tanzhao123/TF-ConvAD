@@ -6,7 +6,7 @@ We compare our model with different baselines based on various metrics, and resu
 |:--:| 
 | *Table 1. Overall results on real-world datasets.* |
 
-|![Figure2](pic/result_mutli.png)|
+|![Figure2](pic/result_multi.png)|
 |:--:|
 | *Table 2. Multi-metrics results on real-world multivariate datasets.* |
 
